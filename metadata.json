@@ -1,0 +1,6 @@
+{
+  "name": "Carryover by Destiny Eze",
+  "description": "Turn unfinished 2026 goals into a realistic, guilt-free 2027 roadmap with gentle weekly check-ins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
